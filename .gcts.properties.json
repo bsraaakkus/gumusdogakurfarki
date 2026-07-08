@@ -1,0 +1,12 @@
+{
+  "name": "bsraaakkus-gumusdogakurfarki",
+  "version": "1.0.0",
+  "description": "bsraaakkus-gumusdogakurfarki",
+  "repositoryLayout": {
+    "format": "json",
+    "formatVersion": "6",
+    "keepClient": "false",
+    "metaInformation": ".gctsmetadata/",
+    "tableContent": "true"
+  }
+}
